@@ -7,7 +7,7 @@
     <em:bootstrap>true</em:bootstrap>
     <em:name>Auto Free Memory</em:name>
     <em:description>Automatically frees memory on user idle</em:description>
-    <em:creator>f</em:creator>
+    <em:creator>길고</em:creator>
     <em:targetApplication>
       <Description>
         <em:id>{8de7fcbb-c55c-4fbe-bfc5-fc555c87dbc4}</em:id>
